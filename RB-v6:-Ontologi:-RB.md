@@ -108,7 +108,7 @@ Datatyper (i urval)
         * acuumulative_text : specifikt för en logg eller lista av textblock
 * term : för "korta" texter så som namn, id-strängar och liknande
 * url
-* password : bör normalt inte visas i klartext (lagras dock okrypterat)
+* password : lagras hashed eller i klartext
 
 ### valbin
 
